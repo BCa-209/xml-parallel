@@ -24,10 +24,12 @@
 
 ## Entregables
 
-- Servicio RabbitMQ operativo.
-- Productor y consumidor funcionales con `ACK` manual, reentrega y DLQ.
-- Pruebas de múltiples consumidores conectados al mismo broker.
+- Configuración de colas y conexión en [broker.py](../master/broker.py) (`RabbitMQConfig.from_env`).
+- Productor en [publisher.py](../master/publisher.py) con colas durables, mensajes persistentes (`delivery_mode=2`) y *publisher confirms*.
+- Consumidor en [consumer.py](../worker/consumer.py) con `ACK` manual, `prefetch_count`, reintentos acotados (`x-retry-count`), DLQ y reconexión automática.
+- Pruebas de integración contra RabbitMQ real en [test_broker.py](../tests/integration/test_broker.py).
 
-## Criterio de avance
+## Validación ejecutada
 
-Las tareas se distribuyen entre consumidores sin invocación directa del Master y una tarea no confirmada vuelve a estar disponible en la cola.
+- Contenedor local `rabbitmq:3.13-management-alpine` (`xml-parallel-rmq`) operativo en puertos `5672` y `15672`.
+- `.\.venv\Scripts\python.exe -m pytest -v`: **18/18 pruebas aprobadas** (incluyendo consumo concurrente con 2 Workers, reentrega de mensajes sin `ACK` y enrutamiento a DLQ tras alcanzar `MAX_RETRIES`).

@@ -394,18 +394,18 @@ RabbitMQ.
 
 ### Tareas
 
--   [ ] Levantar RabbitMQ localmente.
--   [ ] Crear una cola durable de tareas.
--   [ ] Definir mensajes persistentes.
--   [ ] Crear el productor de mensajes en el Master.
--   [ ] Crear el consumidor de mensajes en el Worker.
--   [ ] Configurar confirmación manual (`ACK`) después de persistir el
+-   [x] Levantar RabbitMQ localmente.
+-   [x] Crear una cola durable de tareas.
+-   [x] Definir mensajes persistentes.
+-   [x] Crear el productor de mensajes en el Master.
+-   [x] Crear el consumidor de mensajes en el Worker.
+-   [x] Configurar confirmación manual (`ACK`) después de persistir el
     resultado.
--   [ ] Configurar reentrega de mensajes no confirmados.
--   [ ] Configurar reintentos limitados.
--   [ ] Configurar DLQ para tareas que no pueden completarse.
--   [ ] Definir nombres de colas y variables de entorno.
--   [ ] Registrar errores de conexión y reconexión.
+-   [x] Configurar reentrega de mensajes no confirmados.
+-   [x] Configurar reintentos limitados.
+-   [x] Configurar DLQ para tareas que no pueden completarse.
+-   [x] Definir nombres de colas y variables de entorno.
+-   [x] Registrar errores de conexión y reconexión.
 
 ### Flujo que debe implementarse
 
