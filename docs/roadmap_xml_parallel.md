@@ -40,13 +40,13 @@ versiones secuencial y distribuida.
     000 XML.
 -   [x] La versión secuencial procesa el lote completo y genera
     resultados verificables.
--   [ ] La versión distribuida produce exactamente los mismos resultados
+-   [x] La versión distribuida produce exactamente los mismos resultados
     lógicos que la secuencial.
--   [ ] Se pueden ejecutar pruebas con 1, 2 y 4 Workers.
--   [ ] Una tarea no confirmada se vuelve a procesar si el Worker que la
+-   [x] Se pueden ejecutar pruebas con 1, 2 y 4 Workers.
+-   [x] Una tarea no confirmada se vuelve a procesar si el Worker que la
     recibió desaparece.
--   [ ] Los reintentos no crean resultados duplicados.
--   [ ] El sistema registra errores y permite identificar tareas
+-   [x] Los reintentos no crean resultados duplicados.
+-   [x] El sistema registra errores y permite identificar tareas
     pendientes o fallidas.
 -   [ ] Se demuestra la recuperación después de eliminar un Pod Worker.
 -   [ ] Se calculan tiempo, speedup, eficiencia y throughput mediante
@@ -452,36 +452,36 @@ Workers y la persistencia.
 
 ### Tareas del Master
 
--   [ ] Recibir o localizar un lote.
--   [ ] Crear un `run_id`.
--   [ ] Registrar todas las tareas.
--   [ ] Publicar las tareas pendientes.
--   [ ] Consultar el avance del lote.
--   [ ] Detectar tareas completadas, pendientes y fallidas.
--   [ ] Consolidar resultados desde PostgreSQL.
--   [ ] Generar un resumen final.
--   [ ] Exponer el estado del procesamiento.
+-   [x] Recibir o localizar un lote.
+-   [x] Crear un `run_id`.
+-   [x] Registrar todas las tareas.
+-   [x] Publicar las tareas pendientes.
+-   [x] Consultar el avance del lote.
+-   [x] Detectar tareas completadas, pendientes y fallidas.
+-   [x] Consolidar resultados desde PostgreSQL.
+-   [x] Generar un resumen final.
+-   [x] Exponer el estado del procesamiento.
 
 ### Tareas del Worker
 
--   [ ] Conectarse al broker mediante configuración externa.
--   [ ] Consumir tareas.
--   [ ] Validar el formato del mensaje.
--   [ ] Obtener el XML.
--   [ ] Ejecutar el procesador compartido con la versión secuencial.
--   [ ] Guardar el resultado idempotentemente.
--   [ ] Confirmar el mensaje solo después de guardar correctamente.
--   [ ] Manejar excepciones y reintentos.
--   [ ] Registrar identificador de tarea, duración y resultado.
+-   [x] Conectarse al broker mediante configuración externa.
+-   [x] Consumir tareas.
+-   [x] Validar el formato del mensaje.
+-   [x] Obtener el XML.
+-   [x] Ejecutar el procesador compartido con la versión secuencial.
+-   [x] Guardar el resultado idempotentemente.
+-   [x] Confirmar el mensaje solo después de guardar correctamente.
+-   [x] Manejar excepciones y reintentos.
+-   [x] Registrar identificador de tarea, duración y resultado.
 
 ### Pruebas
 
--   [ ] Ejecutar con un Worker.
--   [ ] Ejecutar con dos Workers.
--   [ ] Ejecutar con cuatro Workers.
--   [ ] Comparar resultados con la referencia secuencial.
--   [ ] Verificar que todas las tareas alcancen un estado terminal.
--   [ ] Verificar que el resumen no cuente duplicados.
+-   [x] Ejecutar con un Worker.
+-   [x] Ejecutar con dos Workers.
+-   [x] Ejecutar con cuatro Workers.
+-   [x] Comparar resultados con la referencia secuencial.
+-   [x] Verificar que todas las tareas alcancen un estado terminal.
+-   [x] Verificar que el resumen no cuente duplicados.
 
 ### Entregables
 

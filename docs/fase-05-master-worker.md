@@ -26,5 +26,10 @@
 
 ## Entregables
 
-- Módulos `master/` y `worker/` operativos localmente.
-- Reporte de equivalencia lógica frente a la ejecución secuencial.
+- Módulos `master/` ([dispatcher.py](../master/dispatcher.py), [aggregator.py](../master/aggregator.py), [main.py](../master/main.py)) y `worker/` ([processor.py](../worker/processor.py), [main.py](../worker/main.py)).
+- Pruebas de integración end-to-end para `P ∈ {1, 2, 4}` en [test_master_worker.py](../tests/integration/test_master_worker.py).
+
+## Validación ejecutada
+
+- `.\.venv\Scripts\python.exe -m pytest -v`: **21/21 pruebas aprobadas** en `19.57s`.
+- Verificada equivalencia lógica exacta (`results == sequential_results`) y cero duplicados/fallos con `P = 1`, `P = 2` y `P = 4` Workers sobre lotes de `100` XML contra PostgreSQL 16 y RabbitMQ 3.13.
