@@ -38,7 +38,7 @@ versiones secuencial y distribuida.
 
 -   [ ] El generador produce lotes reproducibles de 10 000, 25 000 y 50
     000 XML.
--   [ ] La versión secuencial procesa el lote completo y genera
+-   [x] La versión secuencial procesa el lote completo y genera
     resultados verificables.
 -   [ ] La versión distribuida produce exactamente los mismos resultados
     lógicos que la secuencial.
@@ -144,20 +144,20 @@ versión pequeña, también puede enviarse el contenido XML en el mensaje.
 
 ### Tareas
 
--   [ ] Crear el repositorio Git `xml-parallel`.
--   [ ] Crear un `README.md` inicial con objetivo, alcance y
+-   [x] Crear el repositorio Git `xml-parallel`.
+-   [x] Crear un `README.md` inicial con objetivo, alcance y
     tecnologías.
--   [ ] Definir la estructura de carpetas del proyecto.
--   [ ] Elegir una versión de Python y fijarla en el proyecto.
--   [ ] Crear un entorno virtual (`venv`).
--   [ ] Definir dependencias y fijar versiones.
--   [ ] Instalar Docker y verificar que puede ejecutar contenedores.
+-   [x] Definir la estructura de carpetas del proyecto.
+-   [x] Elegir una versión de Python y fijarla en el proyecto.
+-   [x] Crear un entorno virtual (`venv`).
+-   [x] Definir dependencias y fijar versiones.
+-   [x] Instalar Docker y verificar que puede ejecutar contenedores.
 -   [ ] Instalar `kubectl` y Minikube.
 -   [ ] Verificar que Kubernetes inicia y que `kubectl get nodes`
     muestra el nodo listo.
 -   [ ] Reservar recursos para Minikube sin agotar la memoria del
     equipo.
--   [ ] Registrar las versiones de las herramientas en el README.
+-   [x] Registrar las versiones de las herramientas en el README.
 
 ### Decisiones que deben quedar documentadas
 
@@ -191,18 +191,18 @@ y reproducible.
 
 ### Tareas
 
--   [ ] Definir un esquema XML simplificado para el comprobante.
--   [ ] Definir campos obligatorios y sus tipos.
--   [ ] Definir reglas de negocio: identificador, fecha, moneda,
+-   [x] Definir un esquema XML simplificado para el comprobante.
+-   [x] Definir campos obligatorios y sus tipos.
+-   [x] Definir reglas de negocio: identificador, fecha, moneda,
     importes e IGV.
--   [ ] Definir casos válidos e inválidos.
--   [ ] Crear el generador de XML.
--   [ ] Permitir elegir la cantidad de documentos.
--   [ ] Permitir establecer una semilla aleatoria.
--   [ ] Guardar los documentos en directorios separados por ejecución.
--   [ ] Generar un manifiesto CSV o JSON con los identificadores y datos
+-   [x] Definir casos válidos e inválidos.
+-   [x] Crear el generador de XML.
+-   [x] Permitir elegir la cantidad de documentos.
+-   [x] Permitir establecer una semilla aleatoria.
+-   [x] Guardar los documentos en directorios separados por ejecución.
+-   [x] Generar un manifiesto CSV o JSON con los identificadores y datos
     esperados.
--   [ ] Registrar cuántos documentos son válidos y cuántos inválidos.
+-   [x] Registrar cuántos documentos son válidos y cuántos inválidos.
 
 ### Casos de prueba sugeridos
 
@@ -263,18 +263,18 @@ Kubernetes.
 
 ### Tareas
 
--   [ ] Crear una función que lea un comprobante.
--   [ ] Implementar el análisis XML.
--   [ ] Implementar las validaciones estructurales.
--   [ ] Implementar las validaciones de negocio.
--   [ ] Extraer y normalizar los campos.
--   [ ] Generar un resultado uniforme para documentos válidos e
+-   [x] Crear una función que lea un comprobante.
+-   [x] Implementar el análisis XML.
+-   [x] Implementar las validaciones estructurales.
+-   [x] Implementar las validaciones de negocio.
+-   [x] Extraer y normalizar los campos.
+-   [x] Generar un resultado uniforme para documentos válidos e
     inválidos.
--   [ ] Procesar el lote completo secuencialmente.
--   [ ] Guardar los resultados en JSON o PostgreSQL.
--   [ ] Medir tiempo total y cantidad procesada.
--   [ ] Implementar pruebas unitarias para cada regla.
--   [ ] Implementar pruebas de integración con lotes pequeños.
+-   [x] Procesar el lote completo secuencialmente.
+-   [x] Guardar los resultados en JSON o PostgreSQL.
+-   [x] Medir tiempo total y cantidad procesada.
+-   [x] Implementar pruebas unitarias para cada regla.
+-   [x] Implementar pruebas de integración con lotes pequeños.
 
 ### Contrato de resultado sugerido
 

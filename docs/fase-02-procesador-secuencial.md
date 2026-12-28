@@ -31,11 +31,20 @@
 
 ## Entregables
 
-- Procesador reutilizable en `processor/`.
-- Ejecutable secuencial en `sequential/main.py`.
-- Suite de pruebas unitarias y de integración en `tests/`.
-- Archivo de referencia normalizado y ordenado por `document_id` para `100` y `10 000` XML.
+- Procesador reutilizable en `processor/` ([models.py](../processor/models.py), [xml_parser.py](../processor/xml_parser.py), [validator.py](../processor/validator.py)).
+- Ejecutable secuencial en [main.py](../sequential/main.py).
+- Pruebas unitarias y de integración en [test_processor.py](../tests/unit/test_processor.py) y [test_sequential.py](../tests/integration/test_sequential.py).
+- Archivos de referencia normalizados (`sequential_results.json`) ordenados por `(document_id, filename)`.
 
-## Criterio de avance
+## Uso del procesador secuencial
 
-La versión secuencial es determinista, cada documento produce exactamente un resultado y todas las reglas de validación están cubiertas por pruebas antes de pasar a la capa distribuida.
+```powershell
+.\.venv\Scripts\python.exe -m sequential.main --input data\run_100_seed_42
+.\.venv\Scripts\python.exe -m sequential.main --input data\run_10000_seed_42
+```
+
+## Validación y mediciones iniciales
+
+- `pytest -v`: **12/12 pruebas aprobadas** (`test_generator.py`, `test_processor.py`, `test_sequential.py`).
+- **Lote de 100 XML (`seed=42`):** `processed=100`, `valid=83`, `invalid=17`, `duplicates=3`, `elapsed=0.1063s`, `throughput=940.32 docs/s`.
+- **Lote de 10 000 XML (`seed=42`):** `processed=10000`, `valid=8333`, `invalid=1667`, `duplicates=319`, `elapsed=81.1834s`, `throughput=123.18 docs/s`.
