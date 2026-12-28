@@ -1,11 +1,9 @@
 # Informe Técnico: XML-PARALLEL
-## Diseño e Implementación de un Sistema Distribuido Tolerante a Fallos para el Procesamiento Paralelo de Comprobantes Electrónicos XML
+## Sistema Distribuido Tolerante a Fallos para el Procesamiento Paralelo de Comprobantes Electrónicos XML
 
-**Curso:** Computación Paralela y Distribuida  
-**Docente:** Ing. David Apaza Paxi  
-**Estudiante:** Brayan Luis Calderon Calderon  
+**Proyecto:** `xml-parallel`  
 **Repositorio:** https://github.com/BCa-209/xml-parallel  
-**Fecha:** Diciembre de 2026  
+**Tecnologías:** Python 3.12, RabbitMQ 3.13, PostgreSQL 16, Docker 28.4, Kubernetes (Minikube 1.39), FastAPI, Streamlit, Matplotlib  
 
 ---
 
@@ -158,3 +156,23 @@ Se ejecutaron **24 corridas** (`3` repeticiones por configuración tras calentam
 - **Correctitud garantizada:** La arquitectura Master–Worker produce resultados **100% idénticos** a la referencia secuencial, mantiene la integridad ante fallos de Pods (`kubectl delete pod`) y ofrece observabilidad completa mediante FastAPI y Streamlit.
 - **Lección de ingeniería paralela:** Distribuir tareas de granularidad sub-milisegundo una por mensaje introduce un *overhead* de I/O que supera al cómputo puro.
 - **Optimización recomendada:** Agrupar entre `50` y `100` comprobantes por mensaje (*micro-batching*), incrementar `WORKER_PREFETCH_COUNT` y consolidar inserciones por lote en PostgreSQL permitiría amortizar el costo de red/transacción y obtener *speedups* cercanos al lineal en cargas reales.
+
+---
+
+## 6. Referencias y Enlaces del Repositorio
+
+### 6.1 Enlaces del proyecto en GitHub
+- **Repositorio principal:** https://github.com/BCa-209/xml-parallel
+- **Manifiestos Kubernetes (`/k8s`):** https://github.com/BCa-209/xml-parallel/tree/main/k8s
+- **Dockerfiles y Compose (`/docker`):** https://github.com/BCa-209/xml-parallel/tree/main/docker
+- **Master, Worker y Procesador:** https://github.com/BCa-209/xml-parallel/tree/main/master | https://github.com/BCa-209/xml-parallel/tree/main/worker | https://github.com/BCa-209/xml-parallel/tree/main/processor
+- **Dashboard y API (`/dashboard`, `/backend`):** https://github.com/BCa-209/xml-parallel/tree/main/dashboard | https://github.com/BCa-209/xml-parallel/tree/main/backend
+- **Benchmarks y Pruebas de Fallos:** https://github.com/BCa-209/xml-parallel/tree/main/benchmarks | https://github.com/BCa-209/xml-parallel/tree/main/tests/failure
+
+### 6.2 Referencias bibliográficas y documentación técnica
+1. **Kubernetes Documentation.** *Workloads, Deployments, StatefulSets and Services.* Cloud Native Computing Foundation (CNCF). https://kubernetes.io/docs/
+2. **RabbitMQ Documentation.** *Reliability Guide — Publisher Confirms, Consumer Acknowledgements and Dead Letter Exchanges.* Broadcom / RabbitMQ. https://www.rabbitmq.com/docs/reliability
+3. **PostgreSQL Global Development Group.** *PostgreSQL 16 Documentation — Concurrency Control & Transaction Isolation.* https://www.postgresql.org/docs/16/
+4. **Docker Inc.** *Dockerfile Reference & Multi-container Compose.* https://docs.docker.com/
+5. **FastAPI & Streamlit.** *FastAPI Framework* (https://fastapi.tiangolo.com/) y *Streamlit Documentation* (https://docs.streamlit.io/).
+
