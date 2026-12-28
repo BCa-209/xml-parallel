@@ -116,6 +116,7 @@ docker compose -f docker/docker-compose.yml down
 
 - [Informe técnico final](docs/informe-tecnico.md)
 - [Guion de sustentación (10 minutos)](docs/guion-sustentacion.md)
+- [Fase 11 — Dashboard FastAPI + Streamlit](docs/fase-11-dashboard.md)
 - [Roadmap completo](docs/roadmap_xml_parallel.md)
 - [Decisiones técnicas](docs/decisiones-tecnicas.md)
 - [Especificación del formato XML](docs/formato-xml.md)

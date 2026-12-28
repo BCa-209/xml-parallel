@@ -75,3 +75,36 @@ services:
       DATABASE_PASSWORD: ${DATABASE_PASSWORD:-postgres}
     volumes:
       - ../data:/app/data
+
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    image: xml-parallel-backend:latest
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_NAME: ${DATABASE_NAME:-xml_parallel}
+      DATABASE_USER: ${DATABASE_USER:-postgres}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD:-postgres}
+      RABBITMQ_HOST: rabbitmq
+      RABBITMQ_PORT: 5672
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: ..
+      dockerfile: dashboard/Dockerfile
+    image: xml-parallel-dashboard:latest
+    depends_on:
+      - backend
+    environment:
+      API_BASE_URL: http://backend:8000
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
