@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<comprobante>
+  <document_id>{document_id}</document_id>
+  <issuer_id>{issuer_id}</issuer_id>
+  <issue_date>{issue_date}</issue_date>
+  <currency>{currency}</currency>
+  <subtotal>{subtotal}</subtotal>
+  <tax>{tax}</tax>
+  <total>{total}</total>
+</comprobante>

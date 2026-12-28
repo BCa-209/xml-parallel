@@ -24,6 +24,7 @@ data/
 output/
 *.xml
 !tests/**/*.xml
+!generator/templates/*.xml
 benchmarks/results/*.csv
 benchmarks/results/*.json
 benchmarks/results/*.png
