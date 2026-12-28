@@ -48,7 +48,7 @@ versiones secuencial y distribuida.
 -   [x] Los reintentos no crean resultados duplicados.
 -   [x] El sistema registra errores y permite identificar tareas
     pendientes o fallidas.
--   [ ] Se demuestra la recuperación después de eliminar un Pod Worker.
+-   [x] Se demuestra la recuperación después de eliminar un Pod Worker.
 -   [ ] Se calculan tiempo, speedup, eficiencia y throughput mediante
     mediciones repetidas.
 

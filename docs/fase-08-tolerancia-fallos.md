@@ -21,5 +21,12 @@
 
 ## Entregables
 
-- Guiones o pruebas reproducibles en `tests/failure/`.
-- Logs de caída/recuperación y consultas SQL de verificación de integridad.
+- Script reproducible de caída y recuperación en Kubernetes: [run_fault_demo.ps1](../tests/failure/run_fault_demo.ps1).
+- Verificador SQL de integridad y cero duplicados: [verify_integrity.py](../tests/failure/verify_integrity.py).
+- Pruebas automatizadas de reentrega, `ACK` manual, DLQ y transacciones: [test_broker.py](../tests/integration/test_broker.py) y [test_persistence.py](../tests/integration/test_persistence.py).
+
+## Evidencia ejecutada en Minikube
+
+- Lote de `500` XML (`seed=42`) ejecutado en Kubernetes con `2` réplicas Worker (`run_id=run-k8s-fault-20261228060504`).
+- Eliminación en caliente del Pod `worker-85f8cf6498-96265`; Kubernetes creó el reemplazo y el lote completó en `2.5075s` (`processed=500`, `valid=416`, `invalid=84`, `failed=0`).
+- Comparación exacta contra `sequential_results.json`: **100% de coincidencia lógica, 0 pérdidas, 0 duplicados**.
