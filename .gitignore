@@ -27,7 +27,7 @@ output/
 !generator/templates/*.xml
 benchmarks/results/*.csv
 benchmarks/results/*.json
-benchmarks/results/*.png
+!benchmarks/results/summary_stats.json
 
 # IDE & OS
 .vscode/

@@ -1,0 +1,82 @@
+[
+  {
+    "dataset_size": 500,
+    "worker_replicas": 0,
+    "label": "Secuencial",
+    "mean_time_s": 0.4209,
+    "std_time_s": 0.4559,
+    "mean_throughput": 3540.39,
+    "mean_speedup": 1.0,
+    "mean_efficiency_pct": 100.0
+  },
+  {
+    "dataset_size": 500,
+    "worker_replicas": 1,
+    "label": "P=1",
+    "mean_time_s": 25.9864,
+    "std_time_s": 0.3238,
+    "mean_throughput": 19.24,
+    "mean_speedup": 0.0162,
+    "mean_efficiency_pct": 1.62
+  },
+  {
+    "dataset_size": 500,
+    "worker_replicas": 2,
+    "label": "P=2",
+    "mean_time_s": 26.385,
+    "std_time_s": 0.1075,
+    "mean_throughput": 18.95,
+    "mean_speedup": 0.016,
+    "mean_efficiency_pct": 0.8
+  },
+  {
+    "dataset_size": 500,
+    "worker_replicas": 4,
+    "label": "P=4",
+    "mean_time_s": 24.1138,
+    "std_time_s": 0.7883,
+    "mean_throughput": 20.76,
+    "mean_speedup": 0.0175,
+    "mean_efficiency_pct": 0.44
+  },
+  {
+    "dataset_size": 1000,
+    "worker_replicas": 0,
+    "label": "Secuencial",
+    "mean_time_s": 2.8383,
+    "std_time_s": 3.8626,
+    "mean_throughput": 6267.69,
+    "mean_speedup": 1.0,
+    "mean_efficiency_pct": 100.0
+  },
+  {
+    "dataset_size": 1000,
+    "worker_replicas": 1,
+    "label": "P=1",
+    "mean_time_s": 50.9399,
+    "std_time_s": 2.5983,
+    "mean_throughput": 19.68,
+    "mean_speedup": 0.0559,
+    "mean_efficiency_pct": 5.59
+  },
+  {
+    "dataset_size": 1000,
+    "worker_replicas": 2,
+    "label": "P=2",
+    "mean_time_s": 50.7595,
+    "std_time_s": 1.2076,
+    "mean_throughput": 19.71,
+    "mean_speedup": 0.056,
+    "mean_efficiency_pct": 2.8
+  },
+  {
+    "dataset_size": 1000,
+    "worker_replicas": 4,
+    "label": "P=4",
+    "mean_time_s": 48.3366,
+    "std_time_s": 1.678,
+    "mean_throughput": 20.71,
+    "mean_speedup": 0.0588,
+    "mean_efficiency_pct": 1.47
+  }
+]
