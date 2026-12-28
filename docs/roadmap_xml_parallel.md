@@ -349,17 +349,17 @@ los reintentos no generen duplicados.
 
 ### Tareas
 
--   [ ] Crear el esquema de PostgreSQL.
--   [ ] Definir claves primarias y foráneas.
--   [ ] Añadir una restricción `UNIQUE` para impedir más de un resultado
+-   [x] Crear el esquema de PostgreSQL.
+-   [x] Definir claves primarias y foráneas.
+-   [x] Añadir una restricción `UNIQUE` para impedir más de un resultado
     por tarea.
--   [ ] Definir estados: `pending`, `processing`, `completed`, `failed`.
--   [ ] Implementar transacciones para guardar resultado y cambiar el
+-   [x] Definir estados: `pending`, `processing`, `completed`, `failed`.
+-   [x] Implementar transacciones para guardar resultado y cambiar el
     estado.
--   [ ] Definir cómo se recuperan tareas que quedan en estado
+-   [x] Definir cómo se recuperan tareas que quedan en estado
     `processing`.
--   [ ] Definir una política de reintentos y una cola DLQ.
--   [ ] Definir cómo se determina que un lote terminó.
+-   [x] Definir una política de reintentos y una cola DLQ.
+-   [x] Definir cómo se determina que un lote terminó.
 
 ### Regla crítica de procesamiento
 

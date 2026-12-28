@@ -21,11 +21,12 @@
 
 ## Entregables
 
-- Esquema SQL y migraciones en `persistence/migrations/`.
-- Capa de acceso a datos y repositorios en `persistence/`.
-- Pruebas de inserción repetida y atomicidad transaccional.
-- Documento `docs/integridad-y-estados.md`.
+- Esquema SQL y migraciones en [001_initial_schema.sql](../persistence/migrations/001_initial_schema.sql).
+- Capa de acceso a datos en [database.py](../persistence/database.py) y [repositories.py](../persistence/repositories.py).
+- Pruebas de inserción repetida, atomicidad transaccional y recuperación en [test_persistence.py](../tests/integration/test_persistence.py).
+- Documento [integridad-y-estados.md](integridad-y-estados.md).
 
-## Criterio de avance
+## Validación ejecutada
 
-Procesar dos veces la misma tarea no produce un segundo resultado y una interrupción durante el guardado no deja datos parciales.
+- Contenedor local `postgres:16-alpine` (`xml-parallel-pg`) operativo en el puerto `5432`.
+- `.\.venv\Scripts\python.exe -m pytest -v`: **15/15 pruebas aprobadas** (incluyendo las 3 pruebas de integración contra PostgreSQL real).
