@@ -16,6 +16,21 @@
 
 ## Entregables
 
-- `docker/Dockerfile.master`, `docker/Dockerfile.worker` y `.dockerignore`.
-- Imágenes construibles y verificadas en red Docker local por nombre de servicio.
-- Instrucciones de construcción y ejecución local.
+- [Dockerfile.master](../docker/Dockerfile.master), [Dockerfile.worker](../docker/Dockerfile.worker), [.dockerignore](../.dockerignore), [.env.example](../.env.example) y [docker-compose.yml](../docker/docker-compose.yml).
+- Imágenes `xml-parallel-master:latest` y `xml-parallel-worker:latest` basadas en `python:3.12-slim` con usuario no privilegiado (`appuser`) y `HEALTHCHECK`.
+
+## Construcción y ejecución local con Docker Compose
+
+```powershell
+docker build -f docker/Dockerfile.master -t xml-parallel-master:latest .
+docker build -f docker/Dockerfile.worker -t xml-parallel-worker:latest .
+
+docker compose -f docker/docker-compose.yml up -d --scale worker=2
+docker compose -f docker/docker-compose.yml run --rm master --input /app/data/run_100_seed_42 --output /app/data/run_100_seed_42/docker_results.json
+docker compose -f docker/docker-compose.yml down
+```
+
+## Validación ejecutada
+
+- Construcción exitosa de `xml-parallel-master:latest` y `xml-parallel-worker:latest`.
+- Ejecución end-to-end con `2` contenedores Worker y `1` contenedor Master comunicándose por nombre de servicio (`rabbitmq`, `postgres`) sobre `run_100_seed_42`: `processed=100`, `valid=83`, `invalid=17`, `failed=0`, `elapsed=1.0846s`.

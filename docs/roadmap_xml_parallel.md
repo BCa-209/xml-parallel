@@ -504,20 +504,20 @@ reproducible.
 
 ### Tareas
 
--   [ ] Crear `Dockerfile` para Master.
--   [ ] Crear `Dockerfile` para Worker.
--   [ ] Usar una imagen base ligera y una versión fija de Python.
--   [ ] Instalar dependencias desde un archivo bloqueado.
--   [ ] Ejecutar los procesos con un usuario no privilegiado.
--   [ ] Añadir `.dockerignore`.
--   [ ] Configurar variables de entorno para broker y base de datos.
--   [ ] No fijar IP, contraseñas ni parámetros de entorno dentro del
+-   [x] Crear `Dockerfile` para Master.
+-   [x] Crear `Dockerfile` para Worker.
+-   [x] Usar una imagen base ligera y una versión fija de Python.
+-   [x] Instalar dependencias desde un archivo bloqueado.
+-   [x] Ejecutar los procesos con un usuario no privilegiado.
+-   [x] Añadir `.dockerignore`.
+-   [x] Configurar variables de entorno para broker y base de datos.
+-   [x] No fijar IP, contraseñas ni parámetros de entorno dentro del
     código.
--   [ ] Añadir comprobaciones de salud cuando correspondan.
--   [ ] Construir las imágenes.
--   [ ] Probarlas fuera de Kubernetes, conectadas a RabbitMQ y
+-   [x] Añadir comprobaciones de salud cuando correspondan.
+-   [x] Construir las imágenes.
+-   [x] Probarlas fuera de Kubernetes, conectadas a RabbitMQ y
     PostgreSQL.
--   [ ] Documentar cómo construir y ejecutar cada imagen.
+-   [x] Documentar cómo construir y ejecutar cada imagen.
 
 ### Variables de entorno orientativas
 
