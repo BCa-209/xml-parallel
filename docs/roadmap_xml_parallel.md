@@ -152,10 +152,10 @@ versión pequeña, también puede enviarse el contenido XML en el mensaje.
 -   [x] Crear un entorno virtual (`venv`).
 -   [x] Definir dependencias y fijar versiones.
 -   [x] Instalar Docker y verificar que puede ejecutar contenedores.
--   [ ] Instalar `kubectl` y Minikube.
--   [ ] Verificar que Kubernetes inicia y que `kubectl get nodes`
+-   [x] Instalar `kubectl` y Minikube.
+-   [x] Verificar que Kubernetes inicia y que `kubectl get nodes`
     muestra el nodo listo.
--   [ ] Reservar recursos para Minikube sin agotar la memoria del
+-   [x] Reservar recursos para Minikube sin agotar la memoria del
     equipo.
 -   [x] Registrar las versiones de las herramientas en el README.
 
@@ -587,20 +587,20 @@ de Workers.
 
 ### Tareas
 
--   [ ] Crear el Namespace del proyecto.
--   [ ] Crear ConfigMap y Secret.
--   [ ] Desplegar PostgreSQL con almacenamiento persistente.
--   [ ] Desplegar RabbitMQ con almacenamiento persistente.
--   [ ] Crear Services para PostgreSQL y RabbitMQ.
--   [ ] Desplegar Master.
--   [ ] Crear Service para Master si necesita acceso desde fuera del
+-   [x] Crear el Namespace del proyecto.
+-   [x] Crear ConfigMap y Secret.
+-   [x] Desplegar PostgreSQL con almacenamiento persistente.
+-   [x] Desplegar RabbitMQ con almacenamiento persistente.
+-   [x] Crear Services para PostgreSQL y RabbitMQ.
+-   [x] Desplegar Master.
+-   [x] Crear Service para Master si necesita acceso desde fuera del
     clúster.
--   [ ] Desplegar Workers.
--   [ ] Configurar `requests` y `limits` de CPU y memoria.
--   [ ] Configurar `readinessProbe` y `livenessProbe` adecuadas.
--   [ ] Comprobar DNS interno y conectividad.
--   [ ] Verificar logs y eventos.
--   [ ] Probar escalado manual de Workers.
+-   [x] Desplegar Workers.
+-   [x] Configurar `requests` y `limits` de CPU y memoria.
+-   [x] Configurar `readinessProbe` y `livenessProbe` adecuadas.
+-   [x] Comprobar DNS interno y conectividad.
+-   [x] Verificar logs y eventos.
+-   [x] Probar escalado manual de Workers.
 
 ### Comandos de verificación
 
@@ -617,11 +617,11 @@ en los manifiestos.
 
 ### Escenarios obligatorios
 
--   [ ] P = 1 Worker.
--   [ ] P = 2 Workers.
--   [ ] P = 4 Workers.
--   [ ] Escalar de 1 a 4 y comprobar que aparecen las réplicas.
--   [ ] Escalar de 4 a 1 y comprobar que el sistema sigue operativo.
+-   [x] P = 1 Worker.
+-   [x] P = 2 Workers.
+-   [x] P = 4 Workers.
+-   [x] Escalar de 1 a 4 y comprobar que aparecen las réplicas.
+-   [x] Escalar de 4 a 1 y comprobar que el sistema sigue operativo.
 
 ### Entregables
 
