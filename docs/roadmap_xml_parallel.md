@@ -774,10 +774,10 @@ failure_count
 
 ### Gráficos requeridos
 
--   [ ] Tiempo de ejecución frente al número de Workers.
--   [ ] Speedup frente al número de Workers.
--   [ ] Eficiencia frente al número de Workers.
--   [ ] Throughput frente al número de Workers.
+-   [x] Tiempo de ejecución frente al número de Workers.
+-   [x] Speedup frente al número de Workers.
+-   [x] Eficiencia frente al número de Workers.
+-   [x] Throughput frente al número de Workers.
 -   [ ] Opcional: uso de CPU y memoria por configuración.
 
 ### Análisis que debe incluir el informe
@@ -811,16 +811,16 @@ propiedades técnicas.
 
 ### Repositorio
 
--   [ ] Revisar que el repositorio no contenga contraseñas, credenciales
+-   [x] Revisar que el repositorio no contenga contraseñas, credenciales
     ni archivos temporales.
--   [ ] Documentar requisitos y versiones.
--   [ ] Documentar cómo generar datos.
--   [ ] Documentar cómo ejecutar la versión secuencial.
--   [ ] Documentar cómo desplegar en Kubernetes.
--   [ ] Documentar cómo cambiar P entre 1, 2 y 4.
--   [ ] Documentar cómo ejecutar las pruebas de fallos.
--   [ ] Documentar cómo reproducir los benchmarks.
--   [ ] Añadir capturas o evidencias relevantes.
+-   [x] Documentar requisitos y versiones.
+-   [x] Documentar cómo generar datos.
+-   [x] Documentar cómo ejecutar la versión secuencial.
+-   [x] Documentar cómo desplegar en Kubernetes.
+-   [x] Documentar cómo cambiar P entre 1, 2 y 4.
+-   [x] Documentar cómo ejecutar las pruebas de fallos.
+-   [x] Documentar cómo reproducir los benchmarks.
+-   [x] Añadir capturas o evidencias relevantes.
 
 ### Informe técnico de máximo 5 páginas
 

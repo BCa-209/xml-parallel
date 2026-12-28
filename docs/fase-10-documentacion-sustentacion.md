@@ -29,6 +29,8 @@
 
 ## Entregables finales
 
-- Repositorio Git completo y etiquetado.
-- Informe técnico de hasta 5 páginas.
-- Gráficos, datos de rendimiento y evidencias de tolerancia a fallos.
+- Repositorio Git completo y verificado (sin secretos ni archivos temporales).
+- [Informe técnico](informe-tecnico.md) (5 secciones con arquitectura, tolerancia a fallos y resultados reales).
+- [Guion de sustentación](guion-sustentacion.md) para demostración de 10 minutos.
+- Gráficos y datos de rendimiento en `benchmarks/results/`.
+- Evidencias y scripts de tolerancia a fallos en `tests/failure/`.
