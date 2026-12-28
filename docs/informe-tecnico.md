@@ -1,9 +1,11 @@
 # Informe Técnico: XML-PARALLEL
-## Sistema Distribuido Tolerante a Fallos para el Procesamiento Paralelo de Comprobantes Electrónicos XML
+## Diseño e Implementación de un Sistema Distribuido Tolerante a Fallos para el Procesamiento Paralelo de Comprobantes Electrónicos XML
 
-**Proyecto:** `xml-parallel`  
+**Curso:** Computación Paralela y Distribuida  
+**Docente:** Ing. David Apaza Paxi  
+**Estudiante:** Brayan Luis Calderon Calderon  
 **Repositorio:** https://github.com/BCa-209/xml-parallel  
-**Tecnologías:** Python 3.12, RabbitMQ 3.13, PostgreSQL 16, Docker 28.4, Kubernetes (Minikube 1.39), FastAPI, Streamlit, Matplotlib  
+**Fecha:** Diciembre de 2026  
 
 ---
 
